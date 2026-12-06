@@ -1,0 +1,1711 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Tent Restaurant By Gandharv | Pure-Veg &amp; Vintage Dining in Ichalkaranji</title>
+  <meta name="description" content="Experience pure-vegetarian &amp; vegan culinary delights beneath cozy tent canopies surrounded by vintage antiques at Sundar Bag, Date Mala, Ichalkaranji." />
+
+  <!-- Google Fonts: Cormorant Garamond, Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Tailwind Custom Palette & Typography Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            espresso: {
+              950: '#161210',
+              900: '#1E1916',
+              850: '#26201C',
+              800: '#302823',
+            },
+            parchment: {
+              50: '#FCF9F2',
+              100: '#F7F1E5',
+              200: '#EDE2CE',
+              300: '#DECBA9',
+            },
+            brass: {
+              300: '#DFC08E',
+              400: '#C59B5F',
+              500: '#B08446',
+              600: '#8F6832',
+            },
+            terracotta: {
+              500: '#B85335',
+              600: '#9E4227',
+              700: '#7D321C',
+            },
+            olive: {
+              600: '#495D3E',
+              700: '#38492F',
+              800: '#293622',
+            }
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', '"Playfair Display"', 'Georgia', 'serif'],
+            display: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          backgroundImage: {
+            'canopy-pattern': "url(\"data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0L60 30L30 60L0 30L30 0zm0 8.5L8.5 30 30 51.5 51.5 30 30 8.5z' fill='%23C59B5F' fill-opacity='0.06' fill-rule='evenodd'/%3E%3C/svg%3E\")",
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom scrollbar & subtle animations */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #1E1916;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #8F6832;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #C59B5F;
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-fade-up {
+      animation: fadeSlideUp 0.55s ease-out forwards;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-parchment-50 text-espresso-900 font-sans antialiased selection:bg-brass-400 selection:text-espresso-950 overflow-x-hidden">
+
+  <!-- =========================================================
+       1. STICKY NAVIGATION BAR
+  ========================================================== -->
+  <header id="navbar" class="sticky top-0 inset-x-0 z-40 transition-all duration-300 bg-espresso-950/95 backdrop-blur-md border-b border-brass-400/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo with Tent Canopy Icon -->
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-brass-400/20 to-terracotta-600/20 border border-brass-400/50 flex items-center justify-center shadow-inner group-hover:border-brass-300 transition-colors">
+            <svg class="w-6 h-6 text-brass-400 group-hover:scale-105 transition-transform" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 4L3 29H33L18 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M18 4V29" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 2"/>
+              <path d="M18 15L11 29H25L18 15Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M1 29H35" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display text-lg sm:text-xl font-bold tracking-wide text-parchment-50 leading-none">
+              The Tent Restaurant
+            </span>
+            <span class="text-[11px] uppercase tracking-[0.22em] text-brass-400 font-medium mt-1">
+              By Gandharv • Pure Veg
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-parchment-200">
+          <a href="#about" class="hover:text-brass-400 transition-colors py-2">Our Story</a>
+          <a href="#ambiance" class="hover:text-brass-400 transition-colors py-2">Ambiance</a>
+          <a href="#menu" class="hover:text-brass-400 transition-colors py-2">Menu</a>
+          <a href="#amenities" class="hover:text-brass-400 transition-colors py-2">Amenities</a>
+          <a href="#reviews" class="hover:text-brass-400 transition-colors py-2">Reviews</a>
+          <a href="#contact" class="hover:text-brass-400 transition-colors py-2">Contact</a>
+        </nav>
+
+        <!-- Actions: Menu Bag & Reserve Table -->
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <button
+            type="button"
+            onclick="openBasketModal()"
+            aria-label="Open Takeout and Order Inquiry Bag"
+            class="relative p-2.5 sm:px-3.5 sm:py-2.5 rounded-xl bg-espresso-850 hover:bg-espresso-800 text-parchment-100 border border-brass-400/30 transition-all flex items-center gap-2 text-sm font-medium">
+            <i data-lucide="shopping-bag" class="w-4 h-4 text-brass-400"></i>
+            <span class="hidden sm:inline">Menu Bag</span>
+            <span id="nav-basket-count" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 text-xs font-bold rounded-full bg-terracotta-500 text-white">0</span>
+          </button>
+
+          <a
+            href="#reserve"
+            class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-brass-400 to-brass-500 hover:from-brass-300 hover:to-brass-400 text-espresso-950 font-semibold text-sm shadow-lg shadow-brass-500/20 transition-all transform hover:-translate-y-0.5">
+            <i data-lucide="calendar-check" class="w-4 h-4"></i>
+            <span>Reserve a Table</span>
+          </a>
+
+          <!-- Mobile Hamburger Button -->
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            onclick="toggleMobileMenu()"
+            aria-label="Toggle Menu"
+            class="lg:hidden p-2.5 rounded-xl bg-espresso-850 text-parchment-100 border border-brass-400/25 hover:border-brass-400/60 transition-colors">
+            <i data-lucide="menu" id="menu-icon-open" class="w-5 h-5"></i>
+            <i data-lucide="x" id="menu-icon-close" class="w-5 h-5 hidden"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-espresso-900 border-b border-brass-400/20 px-4 pt-3 pb-6 space-y-2">
+      <a href="#about" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-parchment-100 hover:bg-espresso-800 hover:text-brass-400 font-medium transition-colors">Our Story &amp; Heritage</a>
+      <a href="#ambiance" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-parchment-100 hover:bg-espresso-800 hover:text-brass-400 font-medium transition-colors">Tent &amp; Vintage Ambiance</a>
+      <a href="#menu" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-parchment-100 hover:bg-espresso-800 hover:text-brass-400 font-medium transition-colors">Pure-Veg &amp; Vegan Menu</a>
+      <a href="#amenities" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-parchment-100 hover:bg-espresso-800 hover:text-brass-400 font-medium transition-colors">Amenities &amp; Family Dining</a>
+      <a href="#reviews" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-parchment-100 hover:bg-espresso-800 hover:text-brass-400 font-medium transition-colors">Guest Reviews (4.6 ★)</a>
+      <a href="#contact" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-parchment-100 hover:bg-espresso-800 hover:text-brass-400 font-medium transition-colors">Location &amp; Contact</a>
+      <div class="pt-2">
+        <a href="#reserve" onclick="closeMobileMenu()" class="w-full flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-brass-400 text-espresso-950 font-bold text-base shadow-md">
+          <i data-lucide="calendar-check" class="w-5 h-5"></i>
+          <span>Reserve a Table Now</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       2. HERO SECTION
+  ========================================================== -->
+  <section id="home" class="relative min-h-[88vh] flex items-center py-16 sm:py-24 bg-espresso-950 overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img
+        src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1920&q=80"
+        onerror="this.onerror=null;this.src='https://placehold.co/1920x1080/1E1916/C59B5F?text=The+Tent+Restaurant+By+Gandharv';"
+        alt="Warm tent-inspired dining ambiance with lantern glow"
+        class="w-full h-full object-cover object-center opacity-35 scale-105" />
+      <div class="absolute inset-0 bg-gradient-to-b from-espresso-950/90 via-espresso-950/75 to-espresso-950"></div>
+      <div class="absolute inset-0 bg-canopy-pattern opacity-60"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Left Hero Copy -->
+        <div class="lg:col-span-7 space-y-6 animate-fade-up">
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-olive-700/90 border border-emerald-400/30 text-emerald-100 text-xs sm:text-sm font-semibold tracking-wide">
+              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              100% Pure Vegetarian &amp; Vegan Kitchen
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-espresso-850/90 border border-brass-400/40 text-brass-300 text-xs sm:text-sm font-semibold">
+              <span class="text-amber-400">4.6 ★</span>
+              <span class="text-parchment-300">• 1,100+ Google Reviews</span>
+            </span>
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-parchment-50 leading-[1.12] tracking-tight">
+            Dine Beneath Cozy Canopies &amp; <span class="text-brass-400 italic font-serif">Timeless Antiques</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-parchment-200/90 max-w-2xl leading-relaxed">
+            Welcome to <strong class="text-parchment-50 font-semibold">The Tent Restaurant By Gandharv</strong> in Ichalkaranji—where soulful Indian spices, wholesome pure-vegetarian recipes, glowing fireplace warmth, and curated vintage curios create unforgettable family gatherings.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 sm:gap-6 pt-1 text-sm text-parchment-200">
+            <div class="flex items-center gap-2">
+              <div class="w-8 h-8 rounded-lg bg-brass-400/15 border border-brass-400/30 flex items-center justify-center text-brass-400">
+                <i data-lucide="clock" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <p class="text-xs text-parchment-300/75">Open Daily</p>
+                <p class="font-semibold text-parchment-100">11:00 AM – 11:00 PM</p>
+              </div>
+            </div>
+            <div class="hidden sm:block h-8 w-px bg-brass-400/20"></div>
+            <div class="flex items-center gap-2">
+              <div class="w-8 h-8 rounded-lg bg-terracotta-500/20 border border-terracotta-500/40 flex items-center justify-center text-terracotta-500">
+                <i data-lucide="map-pin" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <p class="text-xs text-parchment-300/75">Location</p>
+                <p class="font-semibold text-parchment-100">Sundar Bag, Date Mala, Ichalkaranji</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-3">
+            <a
+              href="#reserve"
+              class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-gradient-to-r from-brass-400 to-brass-500 hover:from-brass-300 hover:to-brass-400 text-espresso-950 font-bold text-base shadow-xl shadow-brass-500/20 transition-all transform hover:-translate-y-0.5">
+              <i data-lucide="utensils" class="w-5 h-5"></i>
+              <span>Book a Table</span>
+            </a>
+            <a
+              href="#menu"
+              class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-espresso-850/90 hover:bg-espresso-800 text-parchment-50 border border-brass-400/40 hover:border-brass-300 font-semibold text-base transition-all">
+              <span>Explore Pure-Veg Menu</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 text-brass-400"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Visual Showcase Card -->
+        <div class="lg:col-span-5">
+          <div class="relative mx-auto max-w-md">
+            <div class="absolute -inset-3 rounded-t-[140px] rounded-b-3xl border border-brass-400/30 pointer-events-none"></div>
+            <div class="relative rounded-t-[130px] rounded-b-2xl overflow-hidden bg-espresso-900 border-2 border-brass-400/50 shadow-2xl">
+              <img
+                src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=900&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x950/26201C/C59B5F?text=Signature+Pure+Veg+Feast';"
+                alt="Signature Pure-Vegetarian Indian Dishes at The Tent Restaurant"
+                class="w-full h-[380px] sm:h-[440px] object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t from-espresso-950 via-espresso-950/30 to-transparent"></div>
+              <div class="absolute bottom-0 inset-x-0 p-6 space-y-2">
+                <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-terracotta-600/90 text-parchment-50 text-xs font-semibold">
+                  <i data-lucide="flame" class="w-3.5 h-3.5"></i>
+                  <span>Chef's Signature Experience</span>
+                </div>
+                <h2 class="font-serif text-2xl font-bold text-parchment-50">
+                  Tent-Canopy Hospitality by Gandharv
+                </h2>
+                <p class="text-xs sm:text-sm text-parchment-200/85">
+                  Handcrafted pure-veg delicacies served amidst heirloom vintage collectibles, live melodies, and garden breezes.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       3. OUR STORY & VINTAGE AMBIANCE
+  ========================================================== -->
+  <section id="about" class="py-20 sm:py-28 bg-parchment-100 bg-canopy-pattern relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center space-y-4 mb-16">
+        <span class="inline-block text-xs uppercase tracking-[0.25em] font-bold text-terracotta-600">
+          Our Story &amp; Heritage
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-espresso-900">
+          Where Rustic Tent Charm Meets Vintage Collector Soul
+        </h2>
+        <div class="w-24 h-1 bg-gradient-to-r from-transparent via-brass-400 to-transparent mx-auto"></div>
+        <p class="text-base sm:text-lg text-espresso-800/80 leading-relaxed">
+          Nestled in Sundar Bag, Date Mala, <strong class="text-espresso-950">The Tent Restaurant By Gandharv</strong> is a warm pure-vegetarian sanctuary for Ichalkaranji’s families, friends, and food lovers.
+        </p>
+      </div>
+
+      <div id="ambiance" class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <!-- Left Collage -->
+        <div class="lg:col-span-6 grid grid-cols-2 gap-4 sm:gap-5">
+          <div class="space-y-4 sm:space-y-5">
+            <div class="rounded-2xl overflow-hidden shadow-lg border border-brass-400/30 bg-espresso-900">
+              <img
+                src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=700&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x700/302823/DFC08E?text=Cozy+Tent+Canopies';"
+                alt="Cozy draped tent canopy dining seating"
+                class="w-full h-56 sm:h-64 object-cover hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="p-5 rounded-2xl bg-espresso-900 text-parchment-100 border border-brass-400/30 shadow-md">
+              <div class="flex items-center gap-3 mb-2">
+                <i data-lucide="sparkles" class="w-5 h-5 text-brass-400"></i>
+                <h3 class="font-serif text-xl font-bold text-brass-300">Curated Antiques</h3>
+              </div>
+              <p class="text-xs sm:text-sm text-parchment-200/80 leading-relaxed">
+                Heirloom wall curios, brass lanterns, vintage clocks, and rustic artifacts that bring character to every table.
+              </p>
+            </div>
+          </div>
+
+          <div class="space-y-4 sm:space-y-5 pt-6 sm:pt-10">
+            <div class="p-5 rounded-2xl bg-terracotta-600 text-parchment-50 shadow-md">
+              <div class="flex items-center gap-3 mb-2">
+                <i data-lucide="flame" class="w-5 h-5 text-parchment-100"></i>
+                <h3 class="font-serif text-xl font-bold">Fireplace &amp; Live Music</h3>
+              </div>
+              <p class="text-xs sm:text-sm text-parchment-100/90 leading-relaxed">
+                Relax beside warm hearth lighting with soothing live acoustic music on special evenings.
+              </p>
+            </div>
+            <div class="rounded-2xl overflow-hidden shadow-lg border border-brass-400/30 bg-espresso-900">
+              <img
+                src="https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=700&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x700/26201C/C59B5F?text=Outdoor+Garden+Dining';"
+                alt="Outdoor garden seating and warm evening lights"
+                class="w-full h-56 sm:h-64 object-cover hover:scale-105 transition-transform duration-500" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Narrative -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brass-400/15 border border-brass-400/40 text-brass-600 text-xs font-bold uppercase tracking-wider">
+            <span>The Gandharv Hospitality Promise</span>
+          </div>
+
+          <h3 class="font-serif text-3xl sm:text-4xl font-bold text-espresso-900 leading-snug">
+            A Sanctuary of Bold Flavors, Warmth &amp; Nostalgia
+          </h3>
+
+          <p class="text-espresso-800/85 leading-relaxed">
+            Step under our tented canopies and experience a welcoming blend of heritage charm and relaxed dining. Every corner of <span class="font-semibold text-espresso-950">The Tent Restaurant By Gandharv</span> pairs vintage antiques with warm lighting and attentive service.
+          </p>
+
+          <p class="text-espresso-800/85 leading-relaxed">
+            Whether you enjoy sheltered tent pavilions, open garden breezes, or a table near the fireplace, our kitchen prepares 100% pure-vegetarian dishes with freshly ground spices at fair, family-friendly prices.
+          </p>
+
+          <div class="grid sm:grid-cols-3 gap-4 pt-2">
+            <div class="p-4 rounded-2xl bg-parchment-50 border border-brass-400/30 shadow-sm">
+              <div class="w-9 h-9 rounded-xl bg-olive-700/10 text-olive-700 flex items-center justify-center mb-3">
+                <i data-lucide="tent" class="w-5 h-5"></i>
+              </div>
+              <h4 class="font-serif text-lg font-bold text-espresso-900">Tent Canopies</h4>
+              <p class="text-xs text-espresso-800/75 mt-1">Draped fabric ceilings creating a cozy dining alcove.</p>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-parchment-50 border border-brass-400/30 shadow-sm">
+              <div class="w-9 h-9 rounded-xl bg-terracotta-500/10 text-terracotta-600 flex items-center justify-center mb-3">
+                <i data-lucide="music" class="w-5 h-5"></i>
+              </div>
+              <h4 class="font-serif text-lg font-bold text-espresso-900">Live Melodies</h4>
+              <p class="text-xs text-espresso-800/75 mt-1">Soothing live music &amp; warm fireplace ambiance.</p>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-parchment-50 border border-brass-400/30 shadow-sm">
+              <div class="w-9 h-9 rounded-xl bg-brass-500/15 text-brass-600 flex items-center justify-center mb-3">
+                <i data-lucide="trees" class="w-5 h-5"></i>
+              </div>
+              <h4 class="font-serif text-lg font-bold text-espresso-900">Indoor &amp; Garden</h4>
+              <p class="text-xs text-espresso-800/75 mt-1">Garden seating alongside cozy tent pavilions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       4. INTERACTIVE PURE-VEG & VEGAN MENU SHOWCASE
+  ========================================================== -->
+  <section id="menu" class="py-20 sm:py-28 bg-espresso-950 text-parchment-100 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+        <div class="space-y-3 max-w-2xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-olive-800 border border-emerald-500/30 text-emerald-300 text-xs font-semibold">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span>100% Pure Vegetarian • Dedicated Vegan Options</span>
+          </div>
+          <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-parchment-50">
+            Curated Culinary Menu
+          </h2>
+          <p class="text-parchment-200/80 text-sm sm:text-base">
+            Explore pure-vegetarian favorites, bold regional spices, plant-based vegan dishes, tandoor breads, and desserts.
+          </p>
+        </div>
+
+        <!-- Search & Vegan Only Filter -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+          <div class="relative">
+            <i data-lucide="search" class="w-4 h-4 text-brass-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+            <input
+              type="text"
+              id="menu-search"
+              oninput="filterMenu()"
+              placeholder="Search dishes, paneer, vegan..."
+              class="w-full sm:w-64 pl-10 pr-4 py-2.5 rounded-xl bg-espresso-900 border border-brass-400/30 text-sm text-parchment-100 placeholder-parchment-300/50 focus:outline-none focus:border-brass-400" />
+          </div>
+
+          <button
+            type="button"
+            id="vegan-only-btn"
+            onclick="toggleVeganFilter()"
+            class="px-4 py-2.5 rounded-xl bg-espresso-900 border border-emerald-500/30 text-emerald-300 hover:bg-olive-800/60 text-sm font-medium flex items-center justify-center gap-2 transition-all">
+            <i data-lucide="leaf" class="w-4 h-4"></i>
+            <span>Vegan Only</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Category Tabs -->
+      <div class="flex items-center gap-2.5 overflow-x-auto no-scrollbar pb-4 mb-8 border-b border-brass-400/15" id="menu-tabs">
+        <button type="button" onclick="setMenuCategory('All')" data-category="All" class="menu-tab active shrink-0 px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-brass-400 text-espresso-950 shadow-md">
+          All Specialties
+        </button>
+        <button type="button" onclick="setMenuCategory('Starters & Small Plates')" data-category="Starters & Small Plates" class="menu-tab shrink-0 px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-espresso-900 text-parchment-200 hover:text-brass-300 border border-brass-400/20">
+          Starters &amp; Small Plates
+        </button>
+        <button type="button" onclick="setMenuCategory('Main Course')" data-category="Main Course" class="menu-tab shrink-0 px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-espresso-900 text-parchment-200 hover:text-brass-300 border border-brass-400/20">
+          Main Course
+        </button>
+        <button type="button" onclick="setMenuCategory('Tandoor & Breads')" data-category="Tandoor & Breads" class="menu-tab shrink-0 px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-espresso-900 text-parchment-200 hover:text-brass-300 border border-brass-400/20">
+          Tandoor &amp; Breads
+        </button>
+        <button type="button" onclick="setMenuCategory('Vegan Specials')" data-category="Vegan Specials" class="menu-tab shrink-0 px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-espresso-900 text-parchment-200 hover:text-brass-300 border border-brass-400/20">
+          Vegan Specials
+        </button>
+        <button type="button" onclick="setMenuCategory('Desserts & Coffee')" data-category="Desserts & Coffee" class="menu-tab shrink-0 px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-espresso-900 text-parchment-200 hover:text-brass-300 border border-brass-400/20">
+          Desserts &amp; Coffee
+        </button>
+      </div>
+
+      <!-- Dynamic Menu Grid -->
+      <div id="menu-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+      <!-- Empty Filter State -->
+      <div id="menu-empty" class="hidden text-center py-14 bg-espresso-900/60 rounded-2xl border border-brass-400/20">
+        <i data-lucide="utensils-crossed" class="w-10 h-10 text-brass-400 mx-auto mb-3"></i>
+        <h3 class="font-serif text-2xl font-bold text-parchment-100">No matching dishes found</h3>
+        <p class="text-sm text-parchment-300/75 mt-1">Try clearing your search or switching back to all categories.</p>
+        <button type="button" onclick="resetMenuFilters()" class="mt-4 px-5 py-2.5 rounded-xl bg-brass-400 text-espresso-950 font-semibold text-sm">
+          Show All Dishes
+        </button>
+      </div>
+
+      <!-- Order / Takeout Inquiry Banner -->
+      <div class="mt-12 p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-espresso-900 via-espresso-850 to-espresso-900 border border-brass-400/30 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-start sm:items-center gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-brass-400/15 border border-brass-400/40 flex items-center justify-center shrink-0 text-brass-400">
+            <i data-lucide="sparkles" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-parchment-50">Ordering at Your Table or for Takeout?</h3>
+            <p class="text-xs sm:text-sm text-parchment-200/80 mt-0.5">
+              Add dishes to your Menu Bag and send your order directly via WhatsApp.
+            </p>
+          </div>
+        </div>
+        <button
+          type="button"
+          onclick="openBasketModal()"
+          class="w-full md:w-auto shrink-0 px-6 py-3.5 rounded-xl bg-brass-400 hover:bg-brass-300 text-espresso-950 font-bold text-sm flex items-center justify-center gap-2 shadow-lg transition-all">
+          <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+          <span>View Menu Bag (<span id="banner-basket-count">0</span>)</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       5. HIGHLIGHTS & AMENITIES GRID
+  ========================================================== -->
+  <section id="amenities" class="py-20 sm:py-24 bg-parchment-50 border-y border-brass-400/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center space-y-3 mb-14">
+        <span class="text-xs uppercase tracking-[0.25em] font-bold text-terracotta-600">
+          Thoughtful Comforts
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-espresso-900">
+          Designed for Every Generation &amp; Occasion
+        </h2>
+        <p class="text-sm sm:text-base text-espresso-800/80">
+          Comfortable family dining, easy parking, and welcoming touches throughout Sundar Bag, Date Mala.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 rounded-2xl bg-parchment-100/80 border border-brass-400/25 hover:border-brass-400/60 transition-all shadow-sm group">
+          <div class="w-12 h-12 rounded-xl bg-olive-700 text-parchment-50 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+            <i data-lucide="sprout" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-espresso-900 mb-1.5">Pure Veg &amp; Vegan</h3>
+          <p class="text-sm text-espresso-800/80 leading-relaxed">
+            100% pure-vegetarian kitchen with plant-based vegan choices and mild preparations on request.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-parchment-100/80 border border-brass-400/25 hover:border-brass-400/60 transition-all shadow-sm group">
+          <div class="w-12 h-12 rounded-xl bg-terracotta-600 text-parchment-50 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+            <i data-lucide="baby" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-espresso-900 mb-1.5">Family &amp; Kids Friendly</h3>
+          <p class="text-sm text-espresso-800/80 leading-relaxed">
+            Spacious family seating, kid-friendly dishes, high chairs, and joyful birthday gatherings.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-parchment-100/80 border border-brass-400/25 hover:border-brass-400/60 transition-all shadow-sm group">
+          <div class="w-12 h-12 rounded-xl bg-espresso-900 text-brass-400 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+            <i data-lucide="car" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-espresso-900 mb-1.5">Ample Free Parking</h3>
+          <p class="text-sm text-espresso-800/80 leading-relaxed">
+            Convenient free parking space for cars and two-wheelers right at the venue.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-parchment-100/80 border border-brass-400/25 hover:border-brass-400/60 transition-all shadow-sm group">
+          <div class="w-12 h-12 rounded-xl bg-brass-500 text-espresso-950 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+            <i data-lucide="accessibility" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-espresso-900 mb-1.5">Wheelchair Accessible</h3>
+          <p class="text-sm text-espresso-800/80 leading-relaxed">
+            Easy access and comfortable seating for elders and guests with mobility needs.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-parchment-100/80 border border-brass-400/25 hover:border-brass-400/60 transition-all shadow-sm group">
+          <div class="w-12 h-12 rounded-xl bg-olive-700 text-parchment-50 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+            <i data-lucide="sun" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-espresso-900 mb-1.5">Outdoor &amp; Tent Seating</h3>
+          <p class="text-sm text-espresso-800/80 leading-relaxed">
+            Draped tent canopies alongside open-air garden seating in a relaxed setting.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-parchment-100/80 border border-brass-400/25 hover:border-brass-400/60 transition-all shadow-sm group">
+          <div class="w-12 h-12 rounded-xl bg-terracotta-600 text-parchment-50 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+            <i data-lucide="flame" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-espresso-900 mb-1.5">Live Music &amp; Fireplace</h3>
+          <p class="text-sm text-espresso-800/80 leading-relaxed">
+            Warm fireplace glow and live music evenings that elevate dinner conversations.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-parchment-100/80 border border-brass-400/25 hover:border-brass-400/60 transition-all shadow-sm group">
+          <div class="w-12 h-12 rounded-xl bg-espresso-900 text-brass-400 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+            <i data-lucide="package-check" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-espresso-900 mb-1.5">Catering &amp; Takeout</h3>
+          <p class="text-sm text-espresso-800/80 leading-relaxed">
+            Fresh takeaway orders and pure-veg catering inquiries for family events and gatherings.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-parchment-100/80 border border-brass-400/25 hover:border-brass-400/60 transition-all shadow-sm group">
+          <div class="w-12 h-12 rounded-xl bg-brass-500 text-espresso-950 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+            <i data-lucide="party-popper" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-espresso-900 mb-1.5">Private Celebrations</h3>
+          <p class="text-sm text-espresso-800/80 leading-relaxed">
+            Ideal for birthdays, anniversaries, reunions, and group dining in Ichalkaranji.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       6. GUEST REVIEWS & TESTIMONIALS
+  ========================================================== -->
+  <section id="reviews" class="py-20 sm:py-28 bg-parchment-100 bg-canopy-pattern">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+        <div class="space-y-3">
+          <span class="text-xs uppercase tracking-[0.25em] font-bold text-terracotta-600">
+            Loved by Ichalkaranji
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-espresso-900">
+            Stories From Our Guests
+          </h2>
+        </div>
+
+        <div class="inline-flex items-center gap-4 p-4 sm:px-6 sm:py-4 rounded-2xl bg-espresso-900 text-parchment-50 border border-brass-400/40 shadow-lg">
+          <div class="text-3xl sm:text-4xl font-display font-bold text-brass-400">4.6</div>
+          <div class="space-y-0.5">
+            <div class="flex items-center gap-1 text-amber-400 text-sm">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <p class="text-xs sm:text-sm font-medium text-parchment-200">
+              Based on <strong class="text-parchment-50">1,100+ Google reviews</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 lg:gap-8">
+        <article class="p-7 rounded-3xl bg-parchment-50 border border-brass-400/30 shadow-md flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-1 text-amber-500 text-sm">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-terracotta-500/10 text-terracotta-600">
+                Flavor &amp; Value
+              </span>
+            </div>
+            <p class="font-serif text-xl italic text-espresso-900 leading-relaxed">
+              “The tent-themed seating and vintage wall antiques give The Tent Restaurant a distinct charm in Ichalkaranji. Rich gravies, bold spices, and welcoming service at a very reasonable price.”
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-6 mt-6 border-t border-brass-400/20">
+            <div class="w-10 h-10 rounded-full bg-espresso-900 text-brass-400 font-bold flex items-center justify-center text-sm">
+              RK
+            </div>
+            <div>
+              <h4 class="font-bold text-sm text-espresso-900">Rohan Kulkarni</h4>
+              <p class="text-xs text-espresso-800/70">Family Dinner Guest</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="p-7 rounded-3xl bg-espresso-900 text-parchment-100 border border-brass-400/40 shadow-xl flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-1 text-amber-400 text-sm">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-brass-400/20 text-brass-300">
+                Vintage Ambiance
+              </span>
+            </div>
+            <p class="font-serif text-xl italic text-parchment-50 leading-relaxed">
+              “We celebrated a family birthday under the tent canopy. Kids loved exploring the antique decor and warm lights, while elders enjoyed the comfortable seating and pure-veg food.”
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-6 mt-6 border-t border-brass-400/20">
+            <div class="w-10 h-10 rounded-full bg-brass-400 text-espresso-950 font-bold flex items-center justify-center text-sm">
+              SP
+            </div>
+            <div>
+              <h4 class="font-bold text-sm text-parchment-50">Snehal Patil</h4>
+              <p class="text-xs text-parchment-300/75">Birthday Celebration • Ichalkaranji</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="p-7 rounded-3xl bg-parchment-50 border border-brass-400/30 shadow-md flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-1 text-amber-500 text-sm">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-olive-700/15 text-olive-700">
+                Garden &amp; Parking
+              </span>
+            </div>
+            <p class="font-serif text-xl italic text-espresso-900 leading-relaxed">
+              “Relaxing evening vibe with outdoor garden seating, live music, and plenty of free parking. Great tandoori starters, Dal Tadka, and hot coffee to round off dinner.”
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-6 mt-6 border-t border-brass-400/20">
+            <div class="w-10 h-10 rounded-full bg-terracotta-600 text-parchment-50 font-bold flex items-center justify-center text-sm">
+              AD
+            </div>
+            <div>
+              <h4 class="font-bold text-sm text-espresso-900">Amit Deshmukh</h4>
+              <p class="text-xs text-espresso-800/70">Weekend Diner</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       7. INTERACTIVE TABLE RESERVATION FORM (11:00 AM - 10:30 PM)
+  ========================================================== -->
+  <section id="reserve" class="py-20 sm:py-28 bg-espresso-900 text-parchment-100 relative overflow-hidden">
+    <div class="absolute inset-0 bg-canopy-pattern opacity-40 pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        <!-- Left Seating Zones & Direct Contact -->
+        <div class="lg:col-span-5 space-y-6">
+          <span class="inline-block text-xs uppercase tracking-[0.25em] font-bold text-brass-400">
+            Table Reservations
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-parchment-50 leading-tight">
+            Reserve Your Tent Canopy Table
+          </h2>
+          <p class="text-parchment-200/85 text-sm sm:text-base leading-relaxed">
+            Choose your preferred seating zone for lunch or dinner between 11:00 AM and 10:30 PM.
+          </p>
+
+          <div class="space-y-3 pt-2">
+            <div class="p-4 rounded-2xl bg-espresso-850/90 border border-brass-400/25 flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-xl bg-brass-400/15 text-brass-400 flex items-center justify-center shrink-0 mt-0.5">
+                <i data-lucide="tent" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-serif text-lg font-bold text-parchment-50">Tent Canopy Indoor</h4>
+                <p class="text-xs text-parchment-300/80">Draped heritage ceilings, vintage antiques &amp; cozy lighting.</p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-espresso-850/90 border border-brass-400/25 flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-xl bg-olive-700/30 text-emerald-300 flex items-center justify-center shrink-0 mt-0.5">
+                <i data-lucide="trees" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-serif text-lg font-bold text-parchment-50">Outdoor Garden</h4>
+                <p class="text-xs text-parchment-300/80">Open-air garden seating at Sundar Bag, Date Mala.</p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-espresso-850/90 border border-brass-400/25 flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-xl bg-terracotta-500/25 text-terracotta-500 flex items-center justify-center shrink-0 mt-0.5">
+                <i data-lucide="users" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-serif text-lg font-bold text-parchment-50">Family Section &amp; Near Fireplace</h4>
+                <p class="text-xs text-parchment-300/80">Spacious family tables or cozy hearth-side seating.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-brass-400/20 space-y-3">
+            <p class="text-xs uppercase tracking-wider text-parchment-300/75 font-semibold">
+              Need quick assistance?
+            </p>
+            <div class="flex flex-wrap gap-3">
+              <a
+                href="tel:08983446480"
+                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-espresso-800 hover:bg-espresso-850 border border-brass-400/40 text-parchment-50 text-sm font-semibold transition-colors">
+                <i data-lucide="phone-call" class="w-4 h-4 text-brass-400"></i>
+                <span>Call 089834 46480</span>
+              </a>
+              <a
+                id="quick-whatsapp-link"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-olive-700 hover:bg-olive-600 text-parchment-50 text-sm font-semibold transition-colors">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span>WhatsApp Desk</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Reservation Form -->
+        <div class="lg:col-span-7">
+          <div class="p-6 sm:p-10 rounded-3xl bg-parchment-50 text-espresso-900 shadow-2xl border-2 border-brass-400/50">
+            <form id="reservation-form" onsubmit="handleReservationSubmit(event)" class="space-y-5">
+              <div class="flex items-center justify-between border-b border-brass-400/25 pb-4">
+                <div>
+                  <h3 class="font-serif text-2xl sm:text-3xl font-bold text-espresso-900">Book Your Experience</h3>
+                  <p class="text-xs sm:text-sm text-espresso-800/75">Seating slots from 11:00 AM to 10:30 PM</p>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-olive-700/15 text-olive-700 text-xs font-bold">
+                  100% Pure Veg
+                </span>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="res-date" class="block text-xs font-bold uppercase tracking-wider text-espresso-800 mb-1.5">
+                    Select Date *
+                  </label>
+                  <input
+                    type="date"
+                    id="res-date"
+                    required
+                    class="w-full px-4 py-3 rounded-xl bg-parchment-100 border border-brass-400/40 text-espresso-950 font-medium text-sm focus:outline-none focus:border-terracotta-600" />
+                </div>
+
+                <div>
+                  <label for="res-time" class="block text-xs font-bold uppercase tracking-wider text-espresso-800 mb-1.5">
+                    Preferred Time (11:00 AM – 10:30 PM) *
+                  </label>
+                  <select
+                    id="res-time"
+                    required
+                    class="w-full px-4 py-3 rounded-xl bg-parchment-100 border border-brass-400/40 text-espresso-950 font-medium text-sm focus:outline-none focus:border-terracotta-600">
+                    <option value="11:00 AM">11:00 AM</option>
+                    <option value="11:30 AM">11:30 AM</option>
+                    <option value="12:00 PM">12:00 PM</option>
+                    <option value="12:30 PM">12:30 PM</option>
+                    <option value="01:00 PM">01:00 PM</option>
+                    <option value="01:30 PM">01:30 PM</option>
+                    <option value="02:00 PM">02:00 PM</option>
+                    <option value="02:30 PM">02:30 PM</option>
+                    <option value="03:00 PM">03:00 PM</option>
+                    <option value="03:30 PM">03:30 PM</option>
+                    <option value="04:00 PM">04:00 PM</option>
+                    <option value="04:30 PM">04:30 PM</option>
+                    <option value="05:00 PM">05:00 PM</option>
+                    <option value="05:30 PM">05:30 PM</option>
+                    <option value="06:00 PM">06:00 PM</option>
+                    <option value="06:30 PM">06:30 PM</option>
+                    <option value="07:00 PM">07:00 PM</option>
+                    <option value="07:30 PM" selected>07:30 PM</option>
+                    <option value="08:00 PM">08:00 PM</option>
+                    <option value="08:30 PM">08:30 PM</option>
+                    <option value="09:00 PM">09:00 PM</option>
+                    <option value="09:30 PM">09:30 PM</option>
+                    <option value="10:00 PM">10:00 PM</option>
+                    <option value="10:30 PM">10:30 PM</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="res-guests" class="block text-xs font-bold uppercase tracking-wider text-espresso-800 mb-1.5">
+                    Party Size *
+                  </label>
+                  <select
+                    id="res-guests"
+                    required
+                    class="w-full px-4 py-3 rounded-xl bg-parchment-100 border border-brass-400/40 text-espresso-950 font-medium text-sm focus:outline-none focus:border-terracotta-600">
+                    <option value="2 Guests">2 Guests</option>
+                    <option value="4 Guests" selected>4 Guests</option>
+                    <option value="6 Guests">6 Guests</option>
+                    <option value="8 Guests">8 Guests</option>
+                    <option value="10+ Guests">10+ Guests</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="res-seating" class="block text-xs font-bold uppercase tracking-wider text-espresso-800 mb-1.5">
+                    Seating Zone *
+                  </label>
+                  <select
+                    id="res-seating"
+                    required
+                    class="w-full px-4 py-3 rounded-xl bg-parchment-100 border border-brass-400/40 text-espresso-950 font-medium text-sm focus:outline-none focus:border-terracotta-600">
+                    <option value="Tent Canopy Indoor">Tent Canopy Indoor</option>
+                    <option value="Outdoor Garden">Outdoor Garden</option>
+                    <option value="Family Section">Family Section</option>
+                    <option value="Near Fireplace">Near Fireplace</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-espresso-800 mb-2">
+                  Occasion
+                </label>
+                <div class="grid grid-cols-3 gap-2.5" id="occasion-selector">
+                  <button type="button" onclick="selectOccasion(this, 'Casual Dinner')" class="occasion-btn active py-2.5 px-3 rounded-xl border border-espresso-900 bg-espresso-900 text-parchment-50 text-xs sm:text-sm font-semibold transition-all">
+                    Casual Dinner
+                  </button>
+                  <button type="button" onclick="selectOccasion(this, 'Birthday')" class="occasion-btn py-2.5 px-3 rounded-xl border border-brass-400/40 bg-parchment-100 text-espresso-900 hover:border-espresso-900 text-xs sm:text-sm font-semibold transition-all">
+                    Birthday
+                  </button>
+                  <button type="button" onclick="selectOccasion(this, 'Group Gathering')" class="occasion-btn py-2.5 px-3 rounded-xl border border-brass-400/40 bg-parchment-100 text-espresso-900 hover:border-espresso-900 text-xs sm:text-sm font-semibold transition-all">
+                    Group Gathering
+                  </button>
+                </div>
+                <input type="hidden" id="res-occasion" value="Casual Dinner" />
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="res-name" class="block text-xs font-bold uppercase tracking-wider text-espresso-800 mb-1.5">
+                    Your Full Name *
+                  </label>
+                  <input
+                    type="text"
+                    id="res-name"
+                    required
+                    placeholder="e.g., Prashant Joshi"
+                    class="w-full px-4 py-3 rounded-xl bg-parchment-100 border border-brass-400/40 text-espresso-950 text-sm focus:outline-none focus:border-terracotta-600" />
+                </div>
+
+                <div>
+                  <label for="res-phone" class="block text-xs font-bold uppercase tracking-wider text-espresso-800 mb-1.5">
+                    Mobile Number *
+                  </label>
+                  <input
+                    type="tel"
+                    id="res-phone"
+                    required
+                    placeholder="e.g., 98220 XXXXX"
+                    class="w-full px-4 py-3 rounded-xl bg-parchment-100 border border-brass-400/40 text-espresso-950 text-sm focus:outline-none focus:border-terracotta-600" />
+                </div>
+              </div>
+
+              <div>
+                <label for="res-notes" class="block text-xs font-bold uppercase tracking-wider text-espresso-800 mb-1.5">
+                  Special Notes (Optional)
+                </label>
+                <input
+                  type="text"
+                  id="res-notes"
+                  placeholder="Kids high chair, vegan preference, birthday surprise..."
+                  class="w-full px-4 py-3 rounded-xl bg-parchment-100 border border-brass-400/40 text-espresso-950 text-sm focus:outline-none focus:border-terracotta-600" />
+              </div>
+
+              <button
+                type="submit"
+                class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-terracotta-600 to-terracotta-500 hover:from-terracotta-700 hover:to-terracotta-600 text-parchment-50 font-bold text-base shadow-xl shadow-terracotta-600/25 transition-all flex items-center justify-center gap-2">
+                <i data-lucide="calendar-check" class="w-5 h-5"></i>
+                <span>Confirm Table Reservation</span>
+              </button>
+            </form>
+
+            <!-- Confirmation View -->
+            <div id="reservation-confirmation" class="hidden text-center py-6 space-y-5">
+              <div class="w-16 h-16 rounded-full bg-olive-700 text-parchment-50 flex items-center justify-center mx-auto shadow-lg">
+                <i data-lucide="check" class="w-8 h-8"></i>
+              </div>
+
+              <div class="space-y-1.5">
+                <span class="text-xs uppercase tracking-widest font-bold text-olive-700">Reservation Noted</span>
+                <h3 class="font-display text-3xl font-bold text-espresso-900">We Look Forward to Hosting You!</h3>
+                <p class="text-sm text-espresso-800/80 max-w-md mx-auto">
+                  Reference <span id="conf-ref" class="font-mono font-bold text-terracotta-600">#TNT-101</span> • Send your booking details via WhatsApp for instant confirmation.
+                </p>
+              </div>
+
+              <div class="p-5 rounded-2xl bg-parchment-100 border border-brass-400/40 text-left max-w-md mx-auto space-y-2.5 text-sm">
+                <div class="flex justify-between">
+                  <span class="text-espresso-800/70">Guest:</span>
+                  <span id="conf-name" class="font-bold text-espresso-950"></span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-espresso-800/70">Date &amp; Time:</span>
+                  <span id="conf-datetime" class="font-bold text-espresso-950"></span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-espresso-800/70">Party Size:</span>
+                  <span id="conf-guests" class="font-bold text-espresso-950"></span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-espresso-800/70">Seating Zone:</span>
+                  <span id="conf-seating" class="font-bold text-espresso-950"></span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-espresso-800/70">Occasion:</span>
+                  <span id="conf-occasion" class="font-bold text-terracotta-600"></span>
+                </div>
+              </div>
+
+              <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+                <a
+                  id="conf-whatsapp-link"
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-olive-700 hover:bg-olive-600 text-parchment-50 font-semibold text-sm transition-colors">
+                  <i data-lucide="message-circle" class="w-4 h-4"></i>
+                  <span>Send on WhatsApp</span>
+                </a>
+                <button
+                  type="button"
+                  onclick="resetReservationForm()"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-espresso-900 hover:bg-espresso-800 text-parchment-50 font-semibold text-sm transition-colors">
+                  <span>Book Another Table</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       8. LOCATION & CONTACT FOOTER
+  ========================================================== -->
+  <footer id="contact" class="bg-espresso-950 text-parchment-200 border-t border-brass-400/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12">
+        <div class="lg:col-span-4 space-y-5">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-xl bg-brass-400/15 border border-brass-400/50 flex items-center justify-center">
+              <svg class="w-6 h-6 text-brass-400" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M18 4L3 29H33L18 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M18 15L11 29H25L18 15Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M1 29H35" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-display text-xl font-bold text-parchment-50">The Tent Restaurant</h3>
+              <p class="text-xs uppercase tracking-[0.2em] text-brass-400">By Gandharv</p>
+            </div>
+          </div>
+
+          <p class="text-sm text-parchment-300/80 leading-relaxed">
+            Pure-vegetarian tent-themed and vintage antique-inspired dining in Sundar Bag, Date Mala, Ichalkaranji.
+          </p>
+
+          <div class="flex flex-wrap gap-2 pt-1">
+            <span class="px-3 py-1 rounded-full bg-olive-800/80 border border-emerald-500/30 text-emerald-300 text-xs font-semibold">
+              100% Pure Veg
+            </span>
+            <span class="px-3 py-1 rounded-full bg-espresso-900 border border-brass-400/30 text-brass-300 text-xs font-semibold">
+              4.6 ★ (1,100+ Reviews)
+            </span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4 space-y-5">
+          <h4 class="font-serif text-2xl font-bold text-parchment-50">Visit &amp; Connect</h4>
+
+          <ul class="space-y-4 text-sm">
+            <li class="flex items-start gap-3">
+              <i data-lucide="map-pin" class="w-5 h-5 text-brass-400 shrink-0 mt-0.5"></i>
+              <div>
+                <p class="font-semibold text-parchment-50">Address</p>
+                <p class="text-parchment-300/85">Sundar Bag, Date Mala, Near Ichalkaranji, Maharashtra 416115</p>
+              </div>
+            </li>
+
+            <li class="flex items-start gap-3">
+              <i data-lucide="phone" class="w-5 h-5 text-brass-400 shrink-0 mt-0.5"></i>
+              <div>
+                <p class="font-semibold text-parchment-50">Phone &amp; Reservations</p>
+                <a href="tel:08983446480" class="text-brass-300 hover:text-brass-400 font-semibold text-base transition-colors">
+                  089834 46480
+                </a>
+              </div>
+            </li>
+
+            <li class="flex items-start gap-3">
+              <i data-lucide="clock" class="w-5 h-5 text-brass-400 shrink-0 mt-0.5"></i>
+              <div>
+                <p class="font-semibold text-parchment-50">Opening Hours</p>
+                <p class="text-parchment-300/85">Mon – Sun: 11:00 AM – 11:00 PM</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-4">
+          <div class="rounded-3xl overflow-hidden bg-espresso-900 border border-brass-400/35 p-5 space-y-4 shadow-xl">
+            <div class="relative h-40 rounded-2xl overflow-hidden bg-espresso-850 border border-brass-400/20 flex items-center justify-center">
+              <div class="absolute inset-0 bg-canopy-pattern opacity-80"></div>
+              <div class="absolute inset-0 bg-gradient-to-br from-olive-800/30 via-transparent to-terracotta-700/30"></div>
+              <div class="relative z-10 text-center px-4">
+                <div class="w-11 h-11 rounded-full bg-terracotta-600 text-parchment-50 flex items-center justify-center mx-auto mb-2 shadow-lg ring-4 ring-brass-400/30">
+                  <i data-lucide="navigation" class="w-5 h-5"></i>
+                </div>
+                <p class="font-serif text-lg font-bold text-parchment-50">Sundar Bag, Date Mala</p>
+                <p class="text-xs text-brass-300">Ichalkaranji, Maharashtra 416115</p>
+              </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-2.5">
+              <a
+                href="https://maps.app.goo.gl/uzHBWKfRhhFGdvQw9"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brass-400 hover:bg-brass-300 text-espresso-950 font-bold text-xs sm:text-sm transition-colors">
+                <i data-lucide="map" class="w-4 h-4"></i>
+                <span>Open in Google Maps</span>
+              </a>
+              <button
+                type="button"
+                onclick="copyAddress()"
+                class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-espresso-850 hover:bg-espresso-800 border border-brass-400/30 text-parchment-100 font-semibold text-xs sm:text-sm transition-colors">
+                <i data-lucide="copy" class="w-4 h-4 text-brass-400"></i>
+                <span>Copy Address</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-14 pt-8 border-t border-brass-400/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-parchment-300/70">
+        <p>© <span id="current-year"></span> The Tent Restaurant By Gandharv. All rights reserved.</p>
+        <div class="flex flex-wrap items-center gap-5">
+          <a href="#about" class="hover:text-brass-400 transition-colors">About</a>
+          <a href="#ambiance" class="hover:text-brass-400 transition-colors">Ambiance</a>
+          <a href="#menu" class="hover:text-brass-400 transition-colors">Pure-Veg Menu</a>
+          <a href="#reviews" class="hover:text-brass-400 transition-colors">Reviews</a>
+          <a href="#reserve" class="hover:text-brass-400 transition-colors">Book a Table</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       ORDER INQUIRY / MENU BAG MODAL
+  ========================================================== -->
+  <div id="basket-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-espresso-950/80 backdrop-blur-sm">
+    <div class="relative w-full max-w-lg rounded-3xl bg-parchment-50 text-espresso-900 border-2 border-brass-400/60 shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
+      <div class="px-6 py-5 bg-espresso-900 text-parchment-50 flex items-center justify-between border-b border-brass-400/30">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-brass-400/20 text-brass-400 flex items-center justify-center">
+            <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 class="font-serif text-xl font-bold">Menu Bag &amp; Order Inquiry</h3>
+            <p class="text-xs text-parchment-300/80">100% Pure Vegetarian • The Tent Restaurant</p>
+          </div>
+        </div>
+        <button type="button" onclick="closeBasketModal()" aria-label="Close modal" class="p-2 rounded-xl bg-espresso-800 text-parchment-200 hover:text-white">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div id="basket-items-container" class="p-6 overflow-y-auto space-y-3 flex-1"></div>
+
+      <div id="basket-footer" class="p-6 bg-parchment-100 border-t border-brass-400/30 space-y-4">
+        <div class="flex items-center justify-between text-base font-bold text-espresso-950">
+          <span>Estimated Total</span>
+          <span id="basket-total" class="font-serif text-2xl text-terracotta-600">₹0</span>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-3">
+          <a
+            id="whatsapp-order-btn"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl bg-olive-700 hover:bg-olive-600 text-parchment-50 font-bold text-sm shadow-md transition-colors">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>Order on WhatsApp</span>
+          </a>
+          <a
+            href="tel:08983446480"
+            class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl bg-espresso-900 hover:bg-espresso-800 text-parchment-50 font-bold text-sm transition-colors">
+            <i data-lucide="phone-call" class="w-4 h-4 text-brass-400"></i>
+            <span>Call to Order</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       TOAST NOTIFICATION BANNER
+  ========================================================== -->
+  <div id="toast-notification" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="px-5 py-3.5 rounded-2xl bg-espresso-900 text-parchment-50 border border-brass-400/50 shadow-2xl flex items-center gap-3 text-sm font-medium">
+      <span class="w-2.5 h-2.5 rounded-full bg-brass-400"></span>
+      <span id="toast-message">Updated!</span>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT: CUSTOMIZATION, MENU, BAG, RESERVATION & QR TABLE
+  ========================================================== -->
+  <script>
+    // =========================================================
+    // CUSTOMIZE HERE: Replace with the owner's WhatsApp number
+    // Format: Country code + 10-digit number (no '+' or spaces)
+    // Example: "919822123456"
+    // =========================================================
+    const OWNER_WHATSAPP_NUMBER = "9922153088";
+
+    // Read ?table=N from URL query string for QR table ordering
+    const urlParams = new URLSearchParams(window.location.search);
+    const DETECTED_TABLE_NUMBER = urlParams.get("table") ? urlParams.get("table").trim() : null;
+
+    // Pure-Vegetarian & Vegan Menu Items (customize names, prices & categories as needed)
+    const MENU_ITEMS = [
+      {
+        id: 1,
+        name: "Gandharv Special Tent Paneer Tikka",
+        category: "Starters & Small Plates",
+        price: 260,
+        vegan: false,
+        spicy: true,
+        badge: "Bestseller",
+        description: "Char-grilled cottage cheese cubes marinated with spiced curd, roasted besan, and herbs."
+      },
+      {
+        id: 2,
+        name: "Tandoori Stuffed Mushrooms",
+        category: "Starters & Small Plates",
+        price: 240,
+        vegan: false,
+        spicy: false,
+        badge: "Chef's Pick",
+        description: "Mushrooms filled with savory herb and cheese stuffing, roasted in our clay tandoor."
+      },
+      {
+        id: 3,
+        name: "Hara Bhara Kabab",
+        category: "Starters & Small Plates",
+        price: 210,
+        vegan: true,
+        spicy: false,
+        badge: "Vegan",
+        description: "Crisp pan-seared spinach, green peas, and spiced potato patties with roasted cashews."
+      },
+      {
+        id: 4,
+        name: "Paneer Kolhapuri",
+        category: "Main Course",
+        price: 290,
+        vegan: false,
+        spicy: true,
+        badge: "Spicy Favorite",
+        description: "Bold, aromatic Kolhapuri-style gravy with roasted spices and soft paneer cubes."
+      },
+      {
+        id: 5,
+        name: "Subz Diwani Handi",
+        category: "Main Course",
+        price: 255,
+        vegan: false,
+        spicy: false,
+        badge: "Family Favorite",
+        description: "Mixed garden vegetables simmered in a rich spinach, cashew, and mild spice gravy."
+      },
+      {
+        id: 6,
+        name: "Dal Tadka Lasooni",
+        category: "Main Course",
+        price: 195,
+        vegan: true,
+        spicy: false,
+        badge: "Vegan",
+        description: "Golden lentils tempered with roasted garlic, cumin, and traditional spices."
+      },
+      {
+        id: 7,
+        name: "Assorted Tandoori Roti & Naan Basket",
+        category: "Tandoor & Breads",
+        price: 180,
+        vegan: false,
+        spicy: false,
+        badge: "For Sharing",
+        description: "Warm clay-oven breads including Butter Naan, Garlic Kulcha, Tandoori Roti, and Lachha Paratha."
+      },
+      {
+        id: 8,
+        name: "Tandoori Whole Wheat Roti",
+        category: "Tandoor & Breads",
+        price: 35,
+        vegan: true,
+        spicy: false,
+        badge: "Vegan",
+        description: "Freshly baked whole-wheat tandoori flatbread (request dry/oil-free if preferred)."
+      },
+      {
+        id: 9,
+        name: "Smoky Baingan Bharta & Bhakri",
+        category: "Vegan Specials",
+        price: 230,
+        vegan: true,
+        spicy: true,
+        badge: "Vegan Special",
+        description: "Fire-roasted eggplant cooked with onions, chilies, and coriander, served with bhakri."
+      },
+      {
+        id: 10,
+        name: "Grilled Veg & Herb Platter",
+        category: "Vegan Specials",
+        price: 310,
+        vegan: true,
+        spicy: false,
+        badge: "Vegan Special",
+        description: "Char-grilled seasonal vegetables, spiced rice, and roasted potatoes with zesty herb sauce."
+      },
+      {
+        id: 11,
+        name: "Sizzling Brownie with Ice Cream",
+        category: "Desserts & Coffee",
+        price: 175,
+        vegan: false,
+        spicy: false,
+        badge: "Dessert",
+        description: "Warm chocolate brownie on a hot sizzler plate topped with vanilla ice cream and chocolate sauce."
+      },
+      {
+        id: 12,
+        name: "Filter Coffee & Masala Chai",
+        category: "Desserts & Coffee",
+        price: 75,
+        vegan: true,
+        spicy: false,
+        badge: "Vegan Option",
+        description: "Freshly brewed filter coffee or spiced tea (plant-based milk option available for vegan guests)."
+      }
+    ];
+
+    // Application State
+    let selectedCategory = 'All';
+    let veganOnly = false;
+    let basket = {}; // { [itemId]: quantity }
+
+    // Initialize everything on DOM ready
+    document.addEventListener('DOMContentLoaded', () => {
+      initTableBannerAndWhatsApp();
+      lucide.createIcons();
+      renderMenu();
+      updateWhatsAppLinks();
+      setMinReservationDate();
+      document.getElementById('current-year').textContent = new Date().getFullYear();
+    });
+
+    // Helper: Builds a wa.me URL and appends "*Table Number:* N" when ?table=N is present
+    function buildWhatsAppUrl(baseMessage) {
+      let message = baseMessage;
+      if (DETECTED_TABLE_NUMBER) {
+        message += `\n*Table Number:* ${DETECTED_TABLE_NUMBER}`;
+      }
+      return `https://wa.me/${OWNER_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+    }
+
+    // Displays "Ordering for Table #N" banner at top when ?table=N is in the URL
+    function initTableBannerAndWhatsApp() {
+      if (DETECTED_TABLE_NUMBER) {
+        const tableBanner = document.createElement('div');
+        tableBanner.id = 'qr-table-banner';
+        tableBanner.textContent = `Ordering for Table #${DETECTED_TABLE_NUMBER}`;
+        tableBanner.style.cssText =
+          'background:#C59B5F;color:#161210;text-align:center;padding:9px 14px;font-weight:700;font-size:14px;letter-spacing:0.03em;position:sticky;top:0;z-index:50;border-bottom:1px solid rgba(22,18,16,0.2);';
+        document.body.prepend(tableBanner);
+
+        // Adjust sticky navbar offset so it sits cleanly below the table banner
+        const navbar = document.getElementById('navbar');
+        if (navbar) {
+          navbar.style.top = `${tableBanner.offsetHeight}px`;
+        }
+      }
+    }
+
+    // Updates general WhatsApp links and the Menu Bag WhatsApp link
+    function updateWhatsAppLinks() {
+      const quickWa = document.getElementById('quick-whatsapp-link');
+      if (quickWa) {
+        quickWa.href = buildWhatsAppUrl(
+          "Hello The Tent Restaurant By Gandharv! I would like to inquire about a table or order."
+        );
+      }
+      renderBasketModal();
+    }
+
+    // Mobile Menu Controls
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const openIcon = document.getElementById('menu-icon-open');
+      const closeIcon = document.getElementById('menu-icon-close');
+      menu.classList.toggle('hidden');
+      openIcon.classList.toggle('hidden');
+      closeIcon.classList.toggle('hidden');
+    }
+
+    function closeMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const openIcon = document.getElementById('menu-icon-open');
+      const closeIcon = document.getElementById('menu-icon-close');
+      menu.classList.add('hidden');
+      openIcon.classList.remove('hidden');
+      closeIcon.classList.add('hidden');
+    }
+
+    // Menu Category, Search & Vegan Filters
+    function setMenuCategory(category) {
+      selectedCategory = category;
+      document.querySelectorAll('.menu-tab').forEach(tab => {
+        if (tab.dataset.category === category) {
+          tab.className = 'menu-tab active shrink-0 px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-brass-400 text-espresso-950 shadow-md';
+        } else {
+          tab.className = 'menu-tab shrink-0 px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-espresso-900 text-parchment-200 hover:text-brass-300 border border-brass-400/20';
+        }
+      });
+      renderMenu();
+    }
+
+    function toggleVeganFilter() {
+      veganOnly = !veganOnly;
+      const btn = document.getElementById('vegan-only-btn');
+      if (veganOnly) {
+        btn.className = 'px-4 py-2.5 rounded-xl bg-olive-700 border border-emerald-400 text-white text-sm font-semibold flex items-center justify-center gap-2 transition-all shadow-md';
+      } else {
+        btn.className = 'px-4 py-2.5 rounded-xl bg-espresso-900 border border-emerald-500/30 text-emerald-300 hover:bg-olive-800/60 text-sm font-medium flex items-center justify-center gap-2 transition-all';
+      }
+      renderMenu();
+    }
+
+    function filterMenu() {
+      renderMenu();
+    }
+
+    function resetMenuFilters() {
+      selectedCategory = 'All';
+      veganOnly = false;
+      document.getElementById('menu-search').value = '';
+      setMenuCategory('All');
+      const btn = document.getElementById('vegan-only-btn');
+      btn.className = 'px-4 py-2.5 rounded-xl bg-espresso-900 border border-emerald-500/30 text-emerald-300 hover:bg-olive-800/60 text-sm font-medium flex items-center justify-center gap-2 transition-all';
+      renderMenu();
+    }
+
+    // Render Filtered Menu Cards
+    function renderMenu() {
+      const grid = document.getElementById('menu-grid');
+      const emptyState = document.getElementById('menu-empty');
+      const searchQuery = document.getElementById('menu-search').value.trim().toLowerCase();
+
+      const filtered = MENU_ITEMS.filter(item => {
+        const matchesCategory = selectedCategory === 'All' || item.category === selectedCategory;
+        const matchesVegan = !veganOnly || item.vegan;
+        const matchesSearch =
+          !searchQuery ||
+          item.name.toLowerCase().includes(searchQuery) ||
+          item.description.toLowerCase().includes(searchQuery) ||
+          item.category.toLowerCase().includes(searchQuery);
+        return matchesCategory && matchesVegan && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      grid.innerHTML = filtered.map(item => {
+        const qty = basket[item.id] || 0;
+        return `
+          <div class="p-6 rounded-3xl bg-espresso-900/95 border border-brass-400/25 hover:border-brass-400/60 transition-all flex flex-col justify-between shadow-lg group">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2 flex-wrap">
+                <div class="flex items-center gap-2">
+                  <span title="100% Pure Vegetarian" class="w-5 h-5 rounded border border-emerald-500 flex items-center justify-center bg-emerald-950/60">
+                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                  </span>
+                  ${item.vegan
+                    ? `<span class="px-2.5 py-0.5 rounded-full bg-olive-800 border border-emerald-400/40 text-emerald-300 text-[11px] font-semibold">Vegan</span>`
+                    : `<span class="px-2.5 py-0.5 rounded-full bg-espresso-850 text-parchment-300/80 text-[11px] font-medium">Pure Veg</span>`
+                  }
+                  ${item.spicy
+                    ? `<span class="px-2 py-0.5 rounded-full bg-terracotta-600/25 text-terracotta-500 text-[11px] font-semibold">Spicy</span>`
+                    : ''
+                  }
+                </div>
+                <span class="text-[11px] font-semibold text-brass-300 tracking-wide">${item.badge}</span>
+              </div>
+
+              <div class="flex items-start justify-between gap-3 pt-1">
+                <h3 class="font-serif text-xl sm:text-2xl font-bold text-parchment-50 group-hover:text-brass-300 transition-colors leading-snug">
+                  ${item.name}
+                </h3>
+                <span class="font-display text-lg sm:text-xl font-bold text-brass-400 shrink-0">
+                  ₹${item.price}
+                </span>
+              </div>
+
+              <p class="text-xs sm:text-sm text-parchment-200/75 leading-relaxed">
+                ${item.description}
+              </p>
+            </div>
+
+            <div class="pt-5 mt-5 border-t border-brass-400/15 flex items-center justify-between">
+              <span class="text-xs text-parchment-300/60">${item.category}</span>
+              ${qty === 0
+                ? `<button type="button" onclick="addToBasket(${item.id})" class="px-4 py-2 rounded-xl bg-espresso-850 hover:bg-brass-400 text-brass-300 hover:text-espresso-950 border border-brass-400/40 font-semibold text-xs transition-all flex items-center gap-1.5">
+                    <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                    <span>Add to Bag</span>
+                  </button>`
+                : `<div class="inline-flex items-center gap-2 bg-espresso-850 border border-brass-400/50 rounded-xl p-1">
+                    <button type="button" onclick="updateBasketQty(${item.id}, -1)" aria-label="Decrease quantity" class="w-7 h-7 rounded-lg bg-espresso-900 hover:bg-terracotta-600 text-parchment-100 flex items-center justify-center font-bold text-sm transition-colors">−</button>
+                    <span class="w-6 text-center text-xs font-bold text-brass-300">${qty}</span>
+                    <button type="button" onclick="updateBasketQty(${item.id}, 1)" aria-label="Increase quantity" class="w-7 h-7 rounded-lg bg-brass-400 text-espresso-950 flex items-center justify-center font-bold text-sm transition-colors">+</button>
+                  </div>`
+              }
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    // Menu Bag & WhatsApp Order Logic
+    function addToBasket(id) {
+      basket[id] = (basket[id] || 0) + 1;
+      updateBasketCounters();
+      renderMenu();
+      renderBasketModal();
+      const item = MENU_ITEMS.find(i => i.id === id);
+      showToast(`Added "${item.name}" to Menu Bag`);
+    }
+
+    function updateBasketQty(id, delta) {
+      if (!basket[id]) return;
+      basket[id] += delta;
+      if (basket[id] <= 0) {
+        delete basket[id];
+      }
+      updateBasketCounters();
+      renderMenu();
+      renderBasketModal();
+    }
+
+    function updateBasketCounters() {
+      const totalItems = Object.values(basket).reduce((sum, count) => sum + count, 0);
+      document.getElementById('nav-basket-count').textContent = totalItems;
+      document.getElementById('banner-basket-count').textContent = totalItems;
+    }
+
+    function openBasketModal() {
+      renderBasketModal();
+      const modal = document.getElementById('basket-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeBasketModal() {
+      const modal = document.getElementById('basket-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function renderBasketModal() {
+      const container = document.getElementById('basket-items-container');
+      const footer = document.getElementById('basket-footer');
+      if (!container || !footer) return;
+
+      const entries = Object.entries(basket);
+      if (entries.length === 0) {
+        footer.classList.add('hidden');
+        container.innerHTML = `
+          <div class="text-center py-10 space-y-3">
+            <div class="w-14 h-14 rounded-2xl bg-brass-400/15 text-brass-600 flex items-center justify-center mx-auto">
+              <i data-lucide="shopping-bag" class="w-7 h-7"></i>
+            </div>
+            <h4 class="font-serif text-2xl font-bold text-espresso-900">Your Menu Bag is Empty</h4>
+            <p class="text-sm text-espresso-800/75 max-w-xs mx-auto">
+              Select pure-vegetarian or vegan dishes from the menu to send an order via WhatsApp.
+            </p>
+            <button type="button" onclick="closeBasketModal()" class="mt-2 px-5 py-2.5 rounded-xl bg-espresso-900 text-parchment-50 text-sm font-semibold">
+              Explore Menu
+            </button>
+          </div>
+        `;
+        lucide.createIcons();
+        return;
+      }
+
+      footer.classList.remove('hidden');
+      let grandTotal = 0;
+      const orderTitle = DETECTED_TABLE_NUMBER
+        ? `Hello The Tent Restaurant By Gandharv! Order from Table #${DETECTED_TABLE_NUMBER}:`
+        : "Hello The Tent Restaurant By Gandharv! I would like to place a Pure-Veg Order:";
+      const lines = [orderTitle];
+
+      container.innerHTML = entries.map(([idStr, qty]) => {
+        const item = MENU_ITEMS.find(i => i.id === Number(idStr));
+        const subtotal = item.price * qty;
+        grandTotal += subtotal;
+        lines.push(`• ${qty}x ${item.name} (₹${subtotal})`);
+
+        return `
+          <div class="p-4 rounded-2xl bg-parchment-100 border border-brass-400/30 flex items-center justify-between gap-3">
+            <div>
+              <h4 class="font-serif text-lg font-bold text-espresso-950">${item.name}</h4>
+              <p class="text-xs text-espresso-800/75">₹${item.price} each • Subtotal: <strong class="text-espresso-950">₹${subtotal}</strong></p>
+            </div>
+            <div class="inline-flex items-center gap-2 bg-parchment-50 border border-brass-400/40 rounded-xl p-1">
+              <button type="button" onclick="updateBasketQty(${item.id}, -1)" class="w-7 h-7 rounded-lg bg-parchment-200 hover:bg-terracotta-600 hover:text-white font-bold text-sm transition-colors">−</button>
+              <span class="w-6 text-center text-xs font-bold text-espresso-950">${qty}</span>
+              <button type="button" onclick="updateBasketQty(${item.id}, 1)" class="w-7 h-7 rounded-lg bg-espresso-900 text-parchment-50 font-bold text-sm transition-colors">+</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('basket-total').textContent = `₹${grandTotal}`;
+      lines.push(`\nEstimated Total: ₹${grandTotal}`);
+      document.getElementById('whatsapp-order-btn').href = buildWhatsAppUrl(lines.join('\n'));
+
+      lucide.createIcons();
+    }
+
+    // Table Reservation Form Logic
+    function setMinReservationDate() {
+      const dateInput = document.getElementById('res-date');
+      const today = new Date();
+      const yyyy = today.getFullYear();
+      const mm = String(today.getMonth() + 1).padStart(2, '0');
+      const dd = String(today.getDate()).padStart(2, '0');
+      const formattedToday = `${yyyy}-${mm}-${dd}`;
+      dateInput.min = formattedToday;
+      dateInput.value = formattedToday;
+    }
+
+    function selectOccasion(btn, occasionLabel) {
+      document.getElementById('res-occasion').value = occasionLabel;
+      document.querySelectorAll('.occasion-btn').forEach(el => {
+        el.className = 'occasion-btn py-2.5 px-3 rounded-xl border border-brass-400/40 bg-parchment-100 text-espresso-900 hover:border-espresso-900 text-xs sm:text-sm font-semibold transition-all';
+      });
+      btn.className = 'occasion-btn active py-2.5 px-3 rounded-xl border border-espresso-900 bg-espresso-900 text-parchment-50 text-xs sm:text-sm font-semibold transition-all';
+    }
+
+    function handleReservationSubmit(event) {
+      event.preventDefault();
+
+      const dateVal = document.getElementById('res-date').value;
+      const timeVal = document.getElementById('res-time').value;
+      const guestsVal = document.getElementById('res-guests').value;
+      const seatingVal = document.getElementById('res-seating').value;
+      const occasionVal = document.getElementById('res-occasion').value;
+      const nameVal = document.getElementById('res-name').value.trim();
+      const phoneVal = document.getElementById('res-phone').value.trim();
+      const notesVal = document.getElementById('res-notes').value.trim();
+      const refNum = '#TNT-' + Math.floor(100 + Math.random() * 900);
+
+      document.getElementById('conf-ref').textContent = refNum;
+      document.getElementById('conf-name').textContent = `${nameVal} (${phoneVal})`;
+      document.getElementById('conf-datetime').textContent = `${dateVal} at ${timeVal}`;
+      document.getElementById('conf-guests').textContent = guestsVal;
+      document.getElementById('conf-seating').textContent = seatingVal;
+      document.getElementById('conf-occasion').textContent = occasionVal;
+
+      const reservationMsg =
+        `Hello The Tent Restaurant By Gandharv! Table Reservation (${refNum}):\n` +
+        `• Name: ${nameVal}\n` +
+        `• Phone: ${phoneVal}\n` +
+        `• Date & Time: ${dateVal} at ${timeVal}\n` +
+        `• Party Size: ${guestsVal}\n` +
+        `• Seating Zone: ${seatingVal}\n` +
+        `• Occasion: ${occasionVal}` +
+        (notesVal ? `\n• Notes: ${notesVal}` : '');
+
+      document.getElementById('conf-whatsapp-link').href = buildWhatsAppUrl(reservationMsg);
+      document.getElementById('reservation-form').classList.add('hidden');
+      document.getElementById('reservation-confirmation').classList.remove('hidden');
+      lucide.createIcons();
+      showToast('Reservation details ready!');
+    }
+
+    function resetReservationForm() {
+      document.getElementById('reservation-form').reset();
+      setMinReservationDate();
+      document.getElementById('reservation-confirmation').classList.add('hidden');
+      document.getElementById('reservation-form').classList.remove('hidden');
+    }
+
+    // Copy Restaurant Address
+    function copyAddress() {
+      const addressText = "The Tent Restaurant By Gandharv, Sundar Bag, Date Mala, Near Ichalkaranji, Maharashtra 416115";
+      const tempInput = document.createElement('textarea');
+      tempInput.value = addressText;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast('Address copied to clipboard');
+      } catch (err) {
+        showToast('Sundar Bag, Date Mala, Ichalkaranji');
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    // Toast Helper
+    let toastTimeout;
+    function showToast(message) {
+      const toast = document.getElementById('toast-notification');
+      document.getElementById('toast-message').textContent = message;
+      toast.classList.remove('translate-y-24', 'opacity-0');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('translate-y-24', 'opacity-0');
+      }, 2800);
+    }
+  </script>
+</body>
+</html>
